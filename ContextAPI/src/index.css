@@ -1,0 +1,32 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  
+
+}
+
+
+
+.light{
+  background-color: lightseagreen;
+   display: flex;  
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+}
+
+.dark{
+  background-color: rgb(32, 41, 41);
+     display: flex;  
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+}
+
+.nav2{
+  display: flex;
+  gap: 30px;
+}
